@@ -1,0 +1,13 @@
+<resources>
+    <style name="Hush" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#007C62</item>
+        <item name="android:windowBackground">#F2F5F1</item>
+        <item name="android:statusBarColor">#F2F5F1</item>
+        <item name="android:navigationBarColor">#F2F5F1</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <color name="forest">#103B35</color>
+</resources>

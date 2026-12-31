@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="48dp"
+    android:gravity="center_vertical" android:orientation="horizontal">
+    <TextView android:id="@+id/label" android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="match_parent" android:gravity="center_vertical"
+        android:text="Volume" android:textAppearance="@android:style/TextAppearance.Material.Notification.Title"
+        android:maxLines="1" android:textSize="15sp" android:ellipsize="end"/>
+    <TextView android:id="@+id/lower" android:layout_width="62dp" android:layout_height="44dp"
+        android:gravity="center" android:text="−" android:textSize="24sp" android:textColor="#AEFED4"
+        android:background="@drawable/lower" android:contentDescription="Lower volume"/>
+    <TextView android:id="@+id/raise" android:layout_width="62dp" android:layout_height="44dp"
+        android:layout_marginStart="8dp" android:gravity="center" android:text="+" android:textSize="24sp"
+        android:textColor="#103B35" android:background="@drawable/raise" android:contentDescription="Raise volume"/>
+</LinearLayout>

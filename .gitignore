@@ -1,0 +1,15 @@
+/build/
+/signing/
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+password
+.env*
+local.properties
+__pycache__/
+*.pyc
+*.log
+*.apk
+!/apk/Hush-Volume-3.0.2.apk

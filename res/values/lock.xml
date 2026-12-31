@@ -1,0 +1,3 @@
+<resources>
+    <string name="lock_description">Displays the Hush volume handle at the edge of the lit lock screen. Tap or slide on the handle to adjust volume. Hush requests no accessibility events, screen contents, screenshots or hardware key input. It cannot unlock the phone.</string>
+</resources>
