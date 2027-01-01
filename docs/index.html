@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hush Volume — On-screen volume controls for Android</title>
+<meta name="description" content="Adjust media and call volume with a slim edge handle, even if your volume keys are broken. Download Hush Volume for Android 8.0 and up.">
+<meta name="theme-color" content="#f7faf6">
+<meta property="og:title" content="Hush Volume for Android">
+<meta property="og:description" content="Tap, hold or slide to change the volume from the edge of your screen.">
+<meta property="og:image" content="https://ahshakib.github.io/hush-volume/controls.png">
+<link rel="icon" href="hush.svg">
+<link rel="preload" as="font" type="font/woff2" href="manrope.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.57.11.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.09 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.16c0 .3.21.67.79.55A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+<symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="hush.svg" width="40" height="40" alt="">Hush Volume</a>
+<nav id="nav"><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#install">Installation</a><a href="#faq">FAQ</a></nav>
+<a class="source" href="https://github.com/ahshakib/hush-volume"><svg><use href="#github"/></svg>GitHub<svg><use href="#arrow"/></svg></a>
+<button class="menu" aria-label="Navigation" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap stage">
+<div class="intro">
+<div class="tag"><svg viewBox="0 0 24 24"><path d="M2 18a10 10 0 0 1 20 0Z" fill="currentColor" stroke="none"/><path d="m5 5 3 5m11-5-3 5"/><path d="M7.5 14h.1m8.8 0h.1" stroke="white" stroke-width="2.4"/></svg> Android 8.0+ <b></b> v3.0.2</div>
+<h1>Volume at your<br><em>fingertips.</em></h1>
+<p>Control media and call volume from the edge of your screen. Tap, hold, or slide, even when your phone’s volume buttons are broken.</p>
+<div class="actions"><a class="cta" href="https://github.com/ahshakib/hush-volume/releases/download/v3.0.2/Hush-Volume-3.0.2.apk"><svg><use href="#download"/></svg>Download APK</a><a class="guide" href="#install">How to install <svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
+<div class="facts"><span><svg viewBox="0 0 24 24"><path d="m3 3 18 18M2 9q2-2 4-2.7M10 5q7-1 12 4M5 13q2-2 5-2m5 0 4 2m-11 4q4-4 8 0M12 20h.01"/></svg>Works offline</span><span><svg viewBox="0 0 24 24"><path d="m12 2 8 3v6q0 7-8 11-8-4-8-11V5zM8.5 11.5l2.5 2.5 4.5-5"/></svg>No ads</span><span><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M8 4l9 5"/></svg>45 KB</span></div>
+</div>
+<div class="art">
+<div class="orbit"></div><div class="wave" aria-hidden="true"></div>
+<div class="phone"><img src="controls.png" width="1080" height="2400" alt="Hush Volume on Android showing the media waveform and edge controls"></div>
+<div class="rocker" aria-label="Volume demo"><button aria-label="Raise demo volume" data-step="1">+</button><i></i><button aria-label="Lower demo volume" data-step="-1">−</button></div>
+<div class="meter"><svg><use href="#speaker"/></svg><input type="range" min="0" max="100" value="53" aria-label="Try the volume slider, demo only"><output>53%</output></div>
+</div>
+</div></section>
+<section class="wrap block" id="features"><small>Features</small><h2>One handle, three ways to adjust.</h2>
+<div class="grid">
+<article><svg viewBox="0 0 32 32"><path d="M10 14v-3a5 5 0 1 1 10 0v3m-4 8V11a2 2 0 1 0-4 0v10l-4-3q-4-1-3 3l6 7h13l2-8q0-3-3-3l-7-2"/></svg><h3>Tap for precision</h3><p>Tap the top to raise volume or the bottom to lower it. Choose Fine for one system level at a time, or Normal for steps of about 5%.</p></article>
+<article><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M16 9v7l5 3"/></svg><h3>Hold to repeat</h3><p>Press either end for a moment to keep adjusting. Lift to stop. Choose a repeat speed and turn on gentle vibration if you like.</p></article>
+<article><svg viewBox="0 0 32 32"><path d="M10 4v24M5 9l5-5 5 5M5 23l5 5 5-5M23 4v8m0 8v8"/><circle cx="23" cy="16" r="4"/></svg><h3>Slide for bigger changes</h3><p>Drag up or down on the strip. For a larger slider, swipe inward first, then slide vertically without lifting your finger.</p></article>
+</div></section>
+<section id="screenshots"><div class="wrap showcase">
+<div><small>Screenshots</small><h2>Set it up for<br>your thumb.</h2><p>Place the handle on either side. Change its height, visibility, and touch area independently.</p><p>Save your favorite media level, mute and restore it, or hide the handle for ten minutes and use the notification buttons.</p><div class="tabs" role="group" aria-label="Select screenshot"><button aria-pressed="true" data-page="controls">Controls</button><button aria-pressed="false" data-page="behavior">Behavior</button></div></div>
+<a class="preview" href="controls.png" aria-label="Open full-size screenshot"><img src="controls.png" width="1080" height="2400" alt="Media controls and handle appearance settings"></a>
+</div></section>
+<section class="wrap block" id="install"><small>Installation</small><h2>Get started on Android.</h2>
+<div class="grid steps">
+<article><h3>Download the APK</h3><p>Open the <a href="https://github.com/ahshakib/hush-volume/releases/download/v3.0.2/Hush-Volume-3.0.2.apk">signed APK</a> from Downloads on a phone running Android 8.0 or newer.</p></article>
+<article><h3>Install Hush Volume</h3><p>If prompted, allow your browser or file manager to install unknown apps. Tap <strong>Install</strong>. You can turn that permission off afterward.</p></article>
+<article><h3>Choose your controls</h3><p>Select <strong>Handle</strong> and allow display over other apps. Prefer the notification alone? Choose <strong>Buttons</strong> and allow notifications.</p></article>
+</div></section>
+<section class="wrap info" id="faq"><div><small>FAQ</small><h2>Common questions</h2></div>
+<div>
+<details><summary>Can I use it on the lock screen?</summary><p>Yes, while the display is awake. Enable Lock screen under Behavior. If the handle is hidden, open System status → Details → Set up lock handle and enable Hush lock handle in Accessibility. Anyone holding the phone can then adjust the volume while locked.</p></details>
+<details><summary>How do I start Hush after a restart?</summary><p>Under System status → Details, enable Start after reboot. With the optional lock service enabled, Hush can restore the handle at first unlock. On MIUI, allow Autostart and set Battery saver to No restrictions if needed. Startup timing varies by phone.</p></details>
+<details><summary>What data does Hush collect?</summary><p>Hush stores preferences and saved levels on your device. It has no internet permission, ads, or analytics. The optional lock service requests no screen contents, screenshots, accessibility events, or key presses. <a href="https://github.com/ahshakib/hush-volume#privacy">Review permissions</a>.</p></details>
+<details><summary>How can I verify the download?</summary><p>Compare the APK’s SHA-256 checksum with the one on the <a href="https://github.com/ahshakib/hush-volume/releases/tag/v3.0.2">GitHub release page</a>. To update without losing settings, install a version signed with the same key.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="#home"><img src="hush.svg" width="34" height="34" alt="">Hush Volume</a><a href="https://github.com/ahshakib/hush-volume">Source code ↗</a><a href="https://github.com/ahshakib/hush-volume/issues">Report an issue ↗</a></div></footer>
+</body></html>
