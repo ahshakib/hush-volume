@@ -12,6 +12,7 @@
 </p>
 <p align="center">
   Android 8.0+ &nbsp;·&nbsp; 45 KB &nbsp;·&nbsp; Works offline &nbsp;·&nbsp; No ads<br>
+  <a href="https://ahshakib.github.io/hush-volume/">Hush Volume for Android</a> &nbsp;·&nbsp;
   <a href="#installation">Installation</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="https://github.com/ahshakib/hush-volume/releases/tag/v3.0.2">Release notes</a>
